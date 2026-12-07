@@ -419,18 +419,7 @@ class Websocket_server_node(Node):
                             finally:
                                 self.data_gather_process = None
                                 
-                            script_path = "scripts/append_csv.bash"
-                            user_folder = f"{RECORD_DIR}/{self.patient_id}_{self.patient_name}"
-
-                            # Run the script
-                            self.data_gather_process = subprocess.run(
-                                [script_path, user_folder],
-                                capture_output=True,
-                                text=True
-                            )
-
-                            print(self.data_gather_process.stdout)
-                            print(self.data_gather_process.stderr) 
+                            # Keep original sessions independent for review and reporting.
                             response = json.dumps({
                                 "status": "success",
                                 "action": "stop_record"
