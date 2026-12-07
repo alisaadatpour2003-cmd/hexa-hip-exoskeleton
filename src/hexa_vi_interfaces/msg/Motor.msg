@@ -1,0 +1,2 @@
+float64 motor_right_torque
+float64 motor_left_torque

@@ -1,0 +1,14 @@
+build/
+install/
+log/
+logs/
+records/
+__pycache__/
+*.pyc
+*.db
+*.sqlite*
+*.csv
+*.pdf
+*.img
+*.xz
+.env

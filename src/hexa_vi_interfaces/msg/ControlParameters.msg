@@ -1,0 +1,17 @@
+int64 mode
+int64 right_assistance_time
+int64 left_assistance_time
+int64 right_delay
+int64 left_delay
+bool is_left
+float64 right_velocity_threshold
+float64 left_velocity_threshold
+float64 right_assistance
+float64 left_assistance
+float64 epsilon
+float64 start_assist_angle
+float64 end_assist_angle
+float64 y_right_start
+float64 y_right_end
+float64 y_left_start
+float64 y_left_end
