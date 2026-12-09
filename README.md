@@ -10,6 +10,17 @@ A bilateral hip exoskeleton research workspace built around ROS 2 Jazzy and Linu
 4. [Recorder](src/hexa_vi_cpp_pkg/src/data_gather.cpp) writes position, velocity, torque and IMU data to CSV. [Gait analysis](src/hexa_vi_py_pkg/hexa_vi_py_pkg/gaid_analysis.py) finds peaks and valleys in bilateral hip angles, estimates timing, cadence and step length, and generates a session trend report. Step length is a geometric estimate.
 5. The [WebSocket bridge](src/hexa_vi_py_pkg/hexa_vi_py_pkg/websocket_server.py) coordinates setup, recording and report requests. This export uses relative runtime paths and a loopback listener. It disables host shutdown requests. The original workspace used SQLite for session metadata. A blank local database can be initialized by the application.
 
+## Integration milestones
+
+| Period | Contribution |
+| --- | --- |
+| September–October 2024 | Investigated Raspberry Pi power and startup behavior and tested scripts for starting the operator application. |
+| February 2025 | Contributed IMU integration documentation shared across HEXA and NEXA. |
+| March–April 2025 | Supported assembly and team walking tests on the HEXA 6 prototype. The ROS and drive work was shared across the team. |
+| November 2025 | Delivered CAN integration documentation and coordinated follow-up bench checks for HEXA 6.5. |
+
+These dates describe the integration work. The recovered ROS workspace below documents the team's software architecture.
+
 ## Offline walkthrough
 
 ```sh
